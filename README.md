@@ -1,16 +1,17 @@
-## Hi there 👋
+ ## Hi there 👋
 
-<!--
-**rra-96/rra-96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Roja
+GRC Analyst, MSc Cyber Security, based in the UK.
 
-Here are some ideas to get you started:
+I work at the intersection of cybersecurity, governance, and 
+regulatory frameworks. My focus is ISO 27001, risk management, 
+and practical compliance for small and mid-sized organisations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### What I'm building
+
+- **grc-toolkit**: open-source templates for policies, risk 
+  registers, audits, and vendor assessments, aligned to 
+  ISO 27001:2022 and NIST CSF 2.0
+- Writing on practical GRC topics
+- Hands-on work with information security frameworks and controls
 -->
